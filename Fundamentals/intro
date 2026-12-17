@@ -1,0 +1,44 @@
+1. What is a Linked List?
+A Linked List is a linear data structure in which elements are stored in separate objects called nodes.
+
+Each node contains two things:
+1. Data – The actual value.
+2. Next – A reference to the next node.
+For example, consider this linked list:
+
+10  Next →  20 Next → 30 Next → None
+Each node points to the next node. None indicates the end.
+Here:
+- First node contains 10.
+- Second node contains 20.
+- Third node contains 30.
+- Last node points to None.
+
+2. Linked List vs Array (Python List)
+You already know Python lists. Let's understand the difference.
+Feature	Array / Python List	      Linked List
+Memory	  Dynamic array	           Separate nodes
+Access	  O(1)	                   O(n)
+Insertion at beginning	O(n)	   O(1)
+Deletion at beginning	O(n)	   O(1)
+Searching	O(n)	               O(n)
+
+Important: Python's built-in list is not a linked list. It is implemented using a dynamic array.
+
+
+3. Types of Linked Lists
+There are three major types.
+1. Singly Linked List
+
+Each node points only to the next node.
+
+2. Doubly Linked List
+
+Each node points to both previous and next nodes.
+
+3. Circular Linked List
+
+The last node points back to the first node.
+
+
+We'll start with a singly linked list.

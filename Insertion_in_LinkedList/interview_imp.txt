@@ -1,0 +1,11 @@
+Important interview concepts
+Concept	Explanation
+head :	Points to the first node
+temp :	Used to traverse the linked list
+temp.next :	Points to the next node
+None :	Indicates the end of the list
+temp.next = new_node :	Connects the new node at the end
+
+Time complexity: \(O(n)\) because we traverse the entire list.
+
+Space complexity: \(O(1)\) auxiliary space.
